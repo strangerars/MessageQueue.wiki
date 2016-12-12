@@ -30,7 +30,7 @@
 *Частные подклассы*	
 
 ***
-* WriterState
-* WriterEvents 
+* @WriterState@
+* @WriterEvents@
 
 
