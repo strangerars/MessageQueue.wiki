@@ -1,0 +1,36 @@
+*Публичные методы класса*
+
+***
+* (Constructor)
+* run 
+
+*Частные методы класса*
+
+***
+* on_start
+* on_stop
+* on_hwm
+* on_lwm
+* on_event
+* do_start
+* do_stop
+* do_hwm
+* do_lwm
+
+*Частные члены класса*
+
+***
+* m_current_state
+* m_trans_table
+* m_q_ptr
+* m_functor
+* m_mutex
+* m_sleeping_cond
+
+*Частные подклассы*	
+
+***
+* WriterState
+* WriterEvents 
+
+
