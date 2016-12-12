@@ -3,7 +3,7 @@
 *Используемые классы*
 
 ***
-* "MessageQueue":https://github.com/
+* "MessageQueue":https://github.com/strangerars/MessageQueue/wiki/MessageQueue-class
 * IMessageQueueEvents
 * Reader
 * Writer
