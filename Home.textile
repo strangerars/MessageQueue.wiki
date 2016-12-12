@@ -4,7 +4,8 @@
 
 ***
 * "MessageQueue":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
-* Reader
-* Writer
-* RetCodes
+* "Reader":https://github.com/strangerars/MessageQueue/wiki/Reader
+* "Writer":https://github.com/strangerars/MessageQueue/wiki/Writer
+* "RetCodes":https://github.com/strangerars/MessageQueue/wiki/RetCodes
+* "IMessageQueueEvents":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents
 
