@@ -1,0 +1,11 @@
+*Проект Messages queue*
+
+*Используемые классы*
+
+***
+* "MessageQueue":https://github.com/
+* IMessageQueueEvents
+* Reader
+* Writer
+* RetCodes
+
