@@ -14,7 +14,7 @@
 * "@put@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::put - метод постановки сообщения в очередь.
 * "@start@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::start - метод, синхронно сообщающий всем ожидающим писателям через интерфейс @IMessageQueueEvents@, о том что очередь готова для записи. Ожидающие читатели типа @Reader@ получают возможность читать из очереди после того, как в ней появляются сообщения.
 * "@stop@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::stop  - метод, синхронно  сообщающий всем ожидающим писателям через интерфейс @IMessageQueueEvents@, о том что очередь завершает свою работу читатели и писатели, работающие с очередью, должны завершить свою работу.
-* "@set_events@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::set_events - метод, позволюящий объекту писателя подписаться на события объекта класса @MessageQueue@.
+* "@set_events@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::set_events - метод, подписывающий объект писателя на события объекта класса @MessageQueue@.
 
 
 *Частные методы класса*
