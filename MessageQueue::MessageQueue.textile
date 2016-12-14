@@ -1,10 +1,13 @@
-Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+Конструктор класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
 
 ***
 # @MessageQueue(uint queue_size, uint hwm, uint lwm)@
 
 ***
-
+*Параметры*
+* @queue_size@
+* @hwm@
+* @wm@
 MessageQueue(uint queue_size, uint hwm, uint lwm) :
 		m_queue_size{ max(1u,queue_size) },
 		m_hwm{ max(1u,min(hwm,queue_size)) },
