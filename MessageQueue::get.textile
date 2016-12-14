@@ -1,1 +1,17 @@
 Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+
+***
+# @MessageQueue(uint queue_size, uint hwm, uint lwm);@
+
+***
+
+***
+*Параметры*
+# 
+
+***
+*Сложность*
+# линейная сложность @O(log(n))@. Зависит от размера очереди.
+
+***
+*Замечания*
