@@ -4,17 +4,16 @@
 # @MessageQueue(uint queue_size, uint hwm, uint lwm)@
 
 ***
+Создает объект класса @MessageQueue@. В качестве вложенного адаптера для организации приоритетов используется объект класса @std::priority_queue@. В свою очередь данный адаптер использует в качестве контейнера @std::vector@.
 *Параметры*
-* @queue_size@
-* @hwm@
-* @wm@
-@MessageQueue(uint queue_size, uint hwm, uint lwm) :@
-		@m_queue_size{ max(1u,queue_size) },@
-		m_hwm{ max(1u,min(hwm,queue_size)) },
-		m_lwm{ max(0u, min(queue_size,min(hwm,lwm))) }
-	{
+* @queue_size@ - размер очереди. Используется для определения размера контейнера @std::vector@.
+* @hwm@ - уровень включения режима запрета записи ("high water mark")
+* @lwm@ - уровень выключения режима запрета записи ("low water mark")
+
+*Сложность*
+# линейная сложность @O(n)@
+
 		vector<P> vec;
 		vec.reserve(m_queue_size);
 		m_queue_ptr = std::make_unique<std::priority_queue < P, vector<P>, Compare>>(Compare(), move(vec));
 
-	}@
