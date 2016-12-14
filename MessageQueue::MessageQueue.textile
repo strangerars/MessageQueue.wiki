@@ -1,7 +1,7 @@
 Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
 
 ***
-@MessageQueue(uint queue_size, uint hwm, uint lwm)@
+# @MessageQueue(uint queue_size, uint hwm, uint lwm)@
 
 ***
 
