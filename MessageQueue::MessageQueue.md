@@ -1,1 +1,1 @@
-.
+Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
