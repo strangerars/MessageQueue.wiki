@@ -1,0 +1,1 @@
+Член класса "@Reader@":https://github.com/strangerars/MessageQueue/wiki/Reader
