@@ -14,7 +14,7 @@
 # линейная сложность @O(n)@
 
 bq. 
-vector\<P\> vec;
+@vector<P> vec;@
 vec.reserve(m_queue_size);
 m_queue_ptr = std::make_unique<std::priority_queue < P, vector<P>, Compare>>(Compare(), move(vec));
 
