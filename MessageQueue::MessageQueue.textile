@@ -20,7 +20,5 @@
 *Замечания*
 * В списке инциализации использованы выражения обеспечивающе взаимное отношение параметров @(queue_size >= hwm >= lwm) AND (hwm >= 1)@
 bq. 
-@vector<P> vec;@
-@vec.reserve(m_queue_size);@
-@m_queue_ptr = std::make_unique<std::priority_queue < P, vector<P>, Compare>>(Compare(), move(vec));@
+* Конструктор по умолчанию отсутсвует. Конструктор копирования и перемещения также отсутсвуют.
 
