@@ -1,7 +1,8 @@
 Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
 
 ***
-# @MessageQueue(uint queue_size, uint hwm, uint lwm);@
+# @inline RetCodes put(T&& item, int priority);@
+# @inline RetCodes put(const T& item, int priority);@
 
 ***
 
