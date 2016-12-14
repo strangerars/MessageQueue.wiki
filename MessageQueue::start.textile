@@ -1,1 +1,16 @@
-Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+Метод класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+
+***
+# @void start()@
+
+***
+
+pr.. Метод переводит очередб в состояние готовности к работе. Также оповещает подписчиков объекта класса через вывзов @on_start()@ интерфейса @IMessageQueueEvents@
+
+pr.. Используемый частный метод является потокобезопасным, доступ организован при помощи scope-based обертки над объектом m_mutex типа std::mutex (std::unique_lock).
+
+***
+
+Сложность
+1. линейная сложность O(n). Зависит от количества подписчиков.
+
