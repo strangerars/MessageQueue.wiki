@@ -20,12 +20,12 @@
 *Частные методы класса*
 
 ***
-* @hwl_check@ - частный  метод, проверяющий если была достигнута верхняя отметка "high water mark". В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и оповещются подписчикам через интерфейc @IMessageQueueEvents@.
-* @lwm_check@ - частный  метод, проверяющий если была достигнута нижняя отметка "low water mark". В случае, если данное условие выполняется, то сбрасывается флаг признака запрета записи и оповещются подписчикам через интерфейc @IMessageQueueEvents@.
-* @notify_lwm@ - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о выставлении флага запрета записи.
-* @notify_hwm@ - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о сбросе флага запрета записи.
-* @notify_start@ - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очердь готова к работе.
-* @notify_stop@  - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очередь завершает свою работу. Вск читатели и писатели, работающий с очередью должны завершить свою работу.
+* "@hwl_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::hwl_check - частный  метод, проверяющий если была достигнута верхняя отметка "high water mark". В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и оповещются подписчикам через интерфейc @IMessageQueueEvents@.
+* "@lwm_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::lwm_check - частный  метод, проверяющий если была достигнута нижняя отметка "low water mark". В случае, если данное условие выполняется, то сбрасывается флаг признака запрета записи и оповещются подписчикам через интерфейc @IMessageQueueEvents@.
+* "@notify_lwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::notify_lwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о выставлении флага запрета записи.
+* "@notify_hwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::notify_hwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о сбросе флага запрета записи.
+* "@notify_start@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::notify_start - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очердь готова к работе.
+* "@notify_stop@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::notify_stop  - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очередь завершает свою работу. Вск читатели и писатели, работающий с очередью должны завершить свою работу.
 
 
 
