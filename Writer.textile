@@ -1,21 +1,21 @@
 *Публичные методы класса*
 
 ***
-* @(Constructor)@
-* @run@ 
+* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer::Writer
+* "@run@":https://github.com/strangerars/MessageQueue/wiki/Writer::run
 
 *Частные методы класса*
 
 ***
-* @on_start@
-* @on_stop@
-* @on_hwm@
-* @on_lwm@
-* @on_event@
-* @do_start@
-* @do_stop@
-* @do_hwm@
-* @do_lwm@
+* "@on_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_start
+* "@on_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_stop
+* "@on_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_hwm
+* "@on_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_lwm
+* "@on_event@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_event
+* "@do_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_start
+* "@do_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_stop
+* "@do_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_hwm
+* "@do_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_lwm
 
 *Частные члены класса*
 
@@ -30,7 +30,7 @@
 *Частные подклассы*	
 
 ***
-* @WriterState@
-* @WriterEvents@
+* "@WriterState@":https://github.com/strangerars/MessageQueue/wiki/WriterState
+* "@WriterEvents@":https://github.com/strangerars/MessageQueue/wiki/WriterEvents
 
 
