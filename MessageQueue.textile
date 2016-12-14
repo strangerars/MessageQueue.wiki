@@ -8,7 +8,7 @@
 
 ***
 
-* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::(Constructor) - конструктор класса MessageQueue;
+* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue::MessageQueue - конструктор класса MessageQueue;
 * @(Destructor)@  - деструктор класса MessageQueue;
 * @get@ - метод постановки сообщения в очередь;
 * @put@ - метод извлекающий сообщение из очереди;
