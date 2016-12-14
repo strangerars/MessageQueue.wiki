@@ -1,0 +1,1 @@
+Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer
