@@ -18,6 +18,6 @@
 ***
 *Частные члены класса*
 
-* @m_handle_functor@
-* @m_q_ptr@
+* @m_handle_functor@ - функтор обработки сообщения.
+* @m_q_ptr@ - указатель на очередь типа @MessageQueue@
 
