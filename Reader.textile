@@ -6,18 +6,18 @@
 
 *Публичные методы класса*
 
-***
+
 * "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Reader::Reader - конструктор класса @Reader@
 * "@run@":https://github.com/strangerars/MessageQueue/wiki/Reader::run - метод осуществляющий чтение из очереди @MessageQueue@  в цикле и вызывающий функцию-обработчик сообщения.
 
+***
 *Частные методы класса*
 
-***
 * "@handle_message@":https://github.com/strangerars/MessageQueue/wiki/Reader::handle_message - метод обрабатывающий сообщения, внутри себя взывает функтор для обработки сообщения, заданный при вызове конструктора.
 
+***
 *Частные члены класса*
 
-***
 * @m_handle_functor@
 * @m_q_ptr@
 
