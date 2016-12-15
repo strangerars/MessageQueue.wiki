@@ -1,7 +1,10 @@
-*Публичные методы класса*
 Объект класса @Reader@ находится в постоянном ожидании сообщений от @MessageQueue@.
 Остановится поток читателя только тогда, когда метод @MessageQueue::get@ вернёт @RetCodes::STOPPED@.
 Ф-ция handle_message вызывается для обработки каждого полученного сообщения.
+
+***
+
+*Публичные методы класса*
 
 ***
 * "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Reader::Reader - конструктор класса @Reader@
