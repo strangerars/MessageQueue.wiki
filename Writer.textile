@@ -14,13 +14,13 @@
 * "@on_event@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_event - метод вызывающий метод обработки события типа @WriterEvents@ в соответсвии с таблицей @m_trans_table@, описывающей конечный автомат класса @Writer@.
 * "@do_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_start - выставляет состояние объекта в @WriterState::SENDING, посылает сигнал потоку ожидающему условную переменную @m_start_cond@.
 * "@do_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_stop - выставляет состояние объекта в @WriterState::STOPPED, посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
-* "@do_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_hwm - выставляет состояние объекта в @WriterState::SLEEPING.
+* "@do_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_hwm - выставляет состояние объекта в @WriterState::SLEEPING@.
 * "@do_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_lwm - выставляет состояние объекта в @WriterState::SENDING  , посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
 
+***
 
 *Частные члены класса*
 
-***
 * @m_current_state@
 * @m_trans_table@
 * @m_q_ptr@
