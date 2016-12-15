@@ -15,6 +15,6 @@
 *Частные члены класса*
 
 ***
-* "@m_handle_functor@":https://github.com/strangerars/MessageQueue/wiki/Reader::m_handle_functor
+* @m_handle_functor@
 * @m_q_ptr@
 
