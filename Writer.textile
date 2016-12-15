@@ -1,8 +1,8 @@
 *Публичные методы класса*
 
 ***
-* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer::Writer
-* "@run@":https://github.com/strangerars/MessageQueue/wiki/Writer::run
+* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer::Writer - конструктор класса @Writer@
+* "@run@":https://github.com/strangerars/MessageQueue/wiki/Writer::run - метод запускающий запись в очередь типа @MessageQueue@ в цикле.
 
 *Частные методы класса*
 
