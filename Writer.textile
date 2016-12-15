@@ -7,20 +7,16 @@
 *Частные методы класса*
 
 ***
-
-on_start – метод вызываемый синхронно из класса очереди MessageQueue, когда в отношении экземляра очереды вызывается метод start
-on_stop – метод вызываемый синхронно из класса очереди MessageQueue, когда в отношении экземляра очереды вызывается метод stop
-on_hwm – метод вызываемый синхронно из класса очереди MessageQueue, когда экземляр очереди переходит в режим запрета записи (когда частный метод @hwl_check возвращает true, при условии, что до этого частный член m_shedding_is_on был в состоянии false)
-on_lwm – метод вызываемый синхронно из класса очереди MessageQueue, когда экземляр очереди выходит из режим запрета записи (когда частный метод lwl_check возвращает true, при условии, что до этого частный член m_shedding_is_on был в состоянии true)
 * "@on_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_start- метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что запись в очередь должна быть начата.
 * "@on_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_stop- метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что чтение из очереди должна быть начата.
 * "@on_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_hwm - метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что запись в очередь должна быть остановлена.
 * "@on_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_lwm - метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что запись в очередь должна быть возобновлена.
-* "@on_event@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_event - метод вызывающий метод обработки собыь=тия типа @WriterEvents@ в соответсвии с таблицей @m_trans_table@, описывающей конечный автомат класса @Writer@.
-* "@do_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_start
-* "@do_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_stop
-* "@do_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_hwm
-* "@do_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_lwm
+* "@on_event@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_event - метод вызывающий метод обработки события типа @WriterEvents@ в соответсвии с таблицей @m_trans_table@, описывающей конечный автомат класса @Writer@.
+* "@do_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_start - выставляет состояние объекта в @WriterState::SENDING, посылает сигнал потоку ожидающему условную переменную @m_start_cond@.
+* "@do_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_stop - выставляет состояние объекта в @WriterState::STOPPED, посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
+* "@do_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_hwm - выставляет состояние объекта в @WriterState::SLEEPING.
+* "@do_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_lwm - выставляет состояние объекта в @WriterState::SENDING  , посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
+
 
 *Частные члены класса*
 
