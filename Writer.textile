@@ -30,7 +30,7 @@
 
 ***
 *Частные подклассы*	
-* "@WriterState@":https://github.com/strangerars/MessageQueue/wiki/WriterState
-* "@WriterEvents@":https://github.com/strangerars/MessageQueue/wiki/WriterEvents
+* "@WriterState@":https://github.com/strangerars/MessageQueue/wiki/WriterState - состояния класса @Writer@.
+* "@WriterEvents@":https://github.com/strangerars/MessageQueue/wiki/WriterEvents - события класса @Writer@.
 
 
