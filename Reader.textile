@@ -4,13 +4,13 @@
 Ф-ция handle_message вызывается для обработки каждого полученного сообщения.
 
 ***
-* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Reader::Reader
-* "@run@":https://github.com/strangerars/MessageQueue/wiki/Reader::run
+* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Reader::Reader - конструктор класса @Reader@
+* "@run@":https://github.com/strangerars/MessageQueue/wiki/Reader::run - метод осуществляющий чтение из очереди @MessageQueue@  в цикле и вызывающий функцию-обработчик сообщения.
 
 *Частные методы класса*
 
 ***
-* "@handle_message@":https://github.com/strangerars/MessageQueue/wiki/Reader::handle_message
+* "@handle_message@":https://github.com/strangerars/MessageQueue/wiki/Reader::handle_message - метод обрабатывающий сообщения, внутри себя взывает функтор для обработки сообщения, заданный при вызове конструктора.
 
 *Частные члены класса*
 
