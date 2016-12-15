@@ -15,7 +15,7 @@
 * "@do_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_start - выставляет состояние объекта в @WriterState::SENDING@, посылает сигнал потоку ожидающему условную переменную @m_start_cond@.
 * "@do_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_stop - выставляет состояние объекта в @WriterState::STOPPED@, посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
 * "@do_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_hwm - выставляет состояние объекта в @WriterState::SLEEPING@.
-* "@do_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_lwm - выставляет состояние объекта в @WriterState::SENDING  , посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
+* "@do_lwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::do_lwm - выставляет состояние объекта в @WriterState::SENDING@  , посылает сигнал потоку ожидающему условную переменную @m_sleeping_cond@.
 
 ***
 
@@ -28,9 +28,8 @@
 * @m_mutex@
 * @m_sleeping_cond@
 
-*Частные подклассы*	
-
 ***
+*Частные подклассы*	
 * "@WriterState@":https://github.com/strangerars/MessageQueue/wiki/WriterState
 * "@WriterEvents@":https://github.com/strangerars/MessageQueue/wiki/WriterEvents
 
