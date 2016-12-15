@@ -1,12 +1,12 @@
-*Публичные методы класса*
 
 ***
+*Публичные методы класса*
 * "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer::Writer - конструктор класса @Writer@
 * "@run@":https://github.com/strangerars/MessageQueue/wiki/Writer::run - метод запускающий запись в очередь типа @MessageQueue@ в цикле.
 
+***
 *Частные методы класса*
 
-***
 * "@on_start@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_start- метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что запись в очередь должна быть начата.
 * "@on_stop@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_stop- метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что чтение из очереди должна быть начата.
 * "@on_hwm@":https://github.com/strangerars/MessageQueue/wiki/Writer::on_hwm - метод интерфейса @IMessageQueueEvents@ сообщающий экземпляру класса @Writer@, что запись в очередь должна быть остановлена.
