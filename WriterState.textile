@@ -1,1 +1,7 @@
 Подкласс класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer
+
+***
+*Состояния класса @Writer@*
+* @STOPPED: 0@ 
+* @SENDING: 1@
+* @SLEEPING:2@
