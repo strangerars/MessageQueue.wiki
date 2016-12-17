@@ -7,7 +7,7 @@
 * "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer - шаблонный класс писателя в очередь, исходный код находится в  файле "Writer.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Writer.h
 * "@RetCodes@":https://github.com/strangerars/MessageQueue/wiki/RetCodes -класс-перечисление возвращаемых значений методов @get@ и @put@ класса @MessageQueue@, исходный код находится в  файле "RetCodes.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/RetCodes.h
 * "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents - интерфейс позволяющий подписать на события класса @MessageQueue@, исходный код находится в  файле "IMessageQueueEvents.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/IMessageQueueEvents.h
-* "Тестовое приложение" - используется для тестирования класса @MessageQueue@, исходный код находится в  файле "PMQueue.cpp":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/PMQueue.cpp
+* *Тестовое приложение* - используется для тестирования класса @MessageQueue@, исходный код находится в  файле "PMQueue.cpp":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/PMQueue.cpp
 
 
 
