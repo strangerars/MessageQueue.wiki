@@ -2,9 +2,9 @@
 
 ***
 *Используемые классы*
-* "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue - шаблонный класс очереди сообщений с приоритетами, исходный код находится в файле "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
+* "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue - шаблонный класс очереди сообщений с приоритетами, исходный код находится в файле "MessageQueue.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/MessageQueue.h
 * "@Reader@":https://github.com/strangerars/MessageQueue/wiki/Reader - шаблонный класс читателя из очереди, исходный код находится в  файле "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
-* "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer - шаблонный класс писателя в очередь, исходный код находится в  файле "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
-* "@RetCodes@":https://github.com/strangerars/MessageQueue/wiki/RetCodes -класс-перечисление возвращаемых значений методов @get@ и @put@ класса @MessageQueue@, исходный код находится в  файле "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
-* "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents - интерфейс позволяющий подписать на события класса @MessageQueue@, исходный код находится в  файле "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
+* "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer - шаблонный класс писателя в очередь, исходный код находится в  файле "Writer.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Writer.h
+* "@RetCodes@":https://github.com/strangerars/MessageQueue/wiki/RetCodes -класс-перечисление возвращаемых значений методов @get@ и @put@ класса @MessageQueue@, исходный код находится в  файле "RetCodes.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/RetCodes.h
+* "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents - интерфейс позволяющий подписать на события класса @MessageQueue@, исходный код находится в  файле "IMessageQueueEvents.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/IMessageQueueEvents.h
 
