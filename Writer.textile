@@ -1,4 +1,4 @@
-
+p. Исходный код: "Writer.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Writer.h
 ***
 *Публичные методы класса*
 * "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer::Writer - конструктор класса @Writer@
