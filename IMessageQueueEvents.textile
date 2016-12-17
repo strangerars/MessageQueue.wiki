@@ -1,5 +1,7 @@
 @IMessageQueueEvents@ - абстрактный класс, описывающий интерфейс подписчика на события класса очереди @MessageQueue@
 
+"IMessageQueueEvents.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/IMessageQueueEvents.h
+
 ***
 * @on_start@ - метод вызываемый синхронно из класса очереди @MessageQueue@, когда в отношении экземляра очереды вызывается метод @start@
 * @on_stop@  - метод вызываемый синхронно из класса очереди @MessageQueue@, когда в отношении экземляра очереды вызывается метод @stop@
