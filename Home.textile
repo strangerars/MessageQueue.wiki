@@ -1,7 +1,7 @@
 *Проект Messages queue*
 
 ***
-*Используемые классы и файлы *
+*Используемые классы и файлы*
 * "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue - шаблонный класс очереди сообщений с приоритетами, исходный код находится в файле "MessageQueue.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/MessageQueue.h
 * "@Reader@":https://github.com/strangerars/MessageQueue/wiki/Reader - шаблонный класс читателя из очереди, исходный код находится в  файле "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
 * "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer - шаблонный класс писателя в очередь, исходный код находится в  файле "Writer.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Writer.h
