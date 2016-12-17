@@ -1,5 +1,6 @@
 *Перечисление @RetCodes@*
 
+p. Исходный код: "RetCodes.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/RetCodes.h
 ***
 * @OK@:        0  успешное завершение операции чтения/записи из/в очередь @MessageQueue@;
 * @HWM@:      -1  возвращается при попытке записи в очередь @MessageQueue@, когда включен режим запрета на запись по достижению уровня "верхней отметки";
