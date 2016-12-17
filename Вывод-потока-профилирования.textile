@@ -1,3 +1,12 @@
 Приложение *message_queue* делает вывод в поток профилирования в формате csv
-p. Заголовок вывода имеет вид.
+*Заголовок вывода имеет вид:*
 @Test #,QUEUE SIZE,MESSAGE SIZE,LWL,HWL,Priority,Tokens count,Mean await time(ns),@
+p. Колонки вывода.
+# @Test #@ 
+# @QUEUE SIZE@
+# @MESSAGE SIZE@
+# @LWL@
+# @HWL@
+# @Priority@
+# @Tokens count@
+# @Mean await time(ns)@
