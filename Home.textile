@@ -6,6 +6,6 @@
 * "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue - шаблонный класс очереди сообщений с приоритетами.
 * "@Reader@":https://github.com/strangerars/MessageQueue/wiki/Reader - шаблонный класс читателя из очереди.
 * "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer - шаблонный класс писателя в очередь.
-* "@RetCodes@":https://github.com/strangerars/MessageQueue/wiki/RetCodes -класс-перечисление возвращаемых значений методов @get@ и @put" класса @MessageQueue@
+* "@RetCodes@":https://github.com/strangerars/MessageQueue/wiki/RetCodes -класс-перечисление возвращаемых значений методов @get@ и @put@ класса @MessageQueue@
 * "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents - интерфейс позволяющий подписать на события класса @MessageQueue@
 
