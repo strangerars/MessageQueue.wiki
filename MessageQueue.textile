@@ -1,3 +1,4 @@
+"Исходный код":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/MessageQueue.h
 *MessageQueue*
 Класс, реализует блокирующую очередь с приоритетами, для асинхронного обмена сообщениями между несколькими потоками «писателей» и «читателей».
 Класс @MessageQueue@ поддерживает механизм HWM/LWM (high water mark/low water mark), приоритеты сообщений, и блокирующий вызов @get@ (вызов блокируется, до появления сообщения в очереди).
