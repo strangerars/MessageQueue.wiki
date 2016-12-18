@@ -1,3 +1,3 @@
 .
 
-!https://raw.githubusercontent.com/wiki/strangerars/MessageQueue/images/pmq_1.png!xxx
+!https://raw.githubusercontent.com/wiki/strangerars/MessageQueue/images/pmq_1.png!
