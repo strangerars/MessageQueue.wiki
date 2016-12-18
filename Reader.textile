@@ -9,7 +9,7 @@ p. Исходный код: "Reader.h":https://github.com/strangerars/MessageQue
 *Публичные методы класса*
 
 
-* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Reader(constructor) - конструктор класса @Reader@
+* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Reader.(constructor) - конструктор класса @Reader@
 * "@run@":https://github.com/strangerars/MessageQueue/wiki/Reader::run - метод осуществляющий чтение из очереди @MessageQueue@  в цикле и вызывающий функцию-обработчик сообщения.
 
 ***
