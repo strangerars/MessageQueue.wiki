@@ -1,4 +1,10 @@
 *Проект Messages queue*
+Данный проект демонстрирует работу блокирующей потокобезопасной очереди с приоритетами и механзмом LWM/HWM.
+
+Microsoft Visual Studio Community 2015
+Version 14.0.25431.01 Update 3
+Visual C++ 2015   00322-20000-00000-AA942
+Microsoft Visual C++ 2015
 
 ***
 *Используемые классы и файлы*
