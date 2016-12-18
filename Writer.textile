@@ -2,7 +2,7 @@ p. Исходный код: "Writer.h":https://github.com/strangerars/MessageQue
 
 ***
 *Публичные методы класса*
-* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer.Writer - конструктор класса @Writer@
+* "@(Constructor)@":https://github.com/strangerars/MessageQueue/wiki/Writer.(constructor) - конструктор класса @Writer@
 * "@run@":https://github.com/strangerars/MessageQueue/wiki/Writer.run - метод запускающий запись в очередь типа @MessageQueue@ в цикле.
 
 ***
