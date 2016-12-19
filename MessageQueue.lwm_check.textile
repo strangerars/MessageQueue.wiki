@@ -1,6 +1,6 @@
 Метод класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
 
-# @inline bool lwl_check();@ 
+# @inline bool lwm_check();@ 
 
 ***
 p. Метод проверяет достижение нижней отметки “low water mark”. В случае, если данное условие выполняется, то сбрасывается флаг признака запрета записи и производится оповещение подписчиков через интерфейc @IMessageQueueEvents@.
