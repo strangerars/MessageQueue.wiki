@@ -1,6 +1,6 @@
 Метод класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
 
-# @inline bool hwl_check();@ 
+# @inline bool hwm_check();@ 
 
 ***
 p. Метод проверяет достижение верхней отметка “high water mark”. В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и производится оповещение подписчиков через интерфейc @IMessageQueueEvents@.
