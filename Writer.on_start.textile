@@ -1,1 +1,10 @@
 Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer
+
+Вызывает метод @on_event@ с параметром @WriterEvents e = EV_START@
+
+# @inline void on_start();@
+
+
+***
+*Сложность*
+O(1) - константная сложность
