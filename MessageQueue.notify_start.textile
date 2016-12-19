@@ -1,1 +1,10 @@
-Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+Метод класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+
+Частный метод, синхронно оповещающий подписчиков через интерфейс IMessageQueueEvents о том, что очердь готова к работе.
+
+***
+# @inline void notify_start();@
+
+***
+*Сложность*
+O(n) - зависит от количества подписчиков.
