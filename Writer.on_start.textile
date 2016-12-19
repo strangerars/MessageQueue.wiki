@@ -1,6 +1,6 @@
 Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer
 
-Вызывает метод @on_event@ с параметром @WriterEvents e = EV_START@
+Вызывает метод @on_event@ с параметром @WriterEvents e = EV_START@, реализующий интерфейс "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents
 
 # @inline void on_start();@
 
