@@ -18,8 +18,8 @@
 ***
 
 *Частные методы класса*
-* "@hwl_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.hwm_check - частный  метод, проверяющий если была достигнута верхняя отметка "high water mark". В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и оповещются подписчикам через интерфейc @IMessageQueueEvents@.
-* "@lwm_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.lwm_check - частный  метод, проверяющий если была достигнута нижняя отметка "low water mark". В случае, если данное условие выполняется, то сбрасывается флаг признака запрета записи и оповещются подписчикам через интерфейc @IMessageQueueEvents@.
+* "@hwl_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.hwm_check - частный  метод, проверяющий если была достигнута верхняя отметка "high water mark". В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и оповещаются подписчикам через интерфейc @IMessageQueueEvents@.
+* "@lwm_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.lwm_check - частный  метод, проверяющий если была достигнута нижняя отметка "low water mark". В случае, если данное условие выполняется, то сбрасывается флаг признака запрета записи и оповещаются подписчикам через интерфейc @IMessageQueueEvents@.
 * "@notify_lwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_lwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о выставлении флага запрета записи.
 * "@notify_hwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_hwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о сбросе флага запрета записи.
 * "@notify_start@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_start - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очердь готова к работе.
@@ -37,5 +37,5 @@
 * @m_is_started@ - частный член класса, признак, что очередь начала свою работу и находится в активном состоянии.
 * @m_queue_ptr@ - частный член класса, указатель на внутренний контейнер.
 * @m_mutex@ - частный член класса, объект мьютекса стандартного класса @std::mutex@ используемый для синхронизации чтения и записи из внутреннего контейнер.
-* @m_non_empty_cond@ - частный член класса имеющий тип @std::condition_variable@, с помощью метода @notify_one@ и @notify_all@ позволяет послать сигнал потоку ожидающему выполнения условия на вызове на методе @wait@, таким образом синквелизируя доступ к очереди.
-* @m_handlers@ - частный член класса, список указателей на подпичиков очереди, имеющих интерфейс @IMessageQueueEvents@.
+* @m_non_empty_cond@ - частный член класса имеющий тип @std::condition_variable@, с помощью метода @notify_one@ и @notify_all@ позволяет послать сигнал потоку ожидающему выполнения условия на вызове на методе @wait@, таким образом организуя доступ к очереди.
+* @m_handlers@ - частный член класса, список указателей на подписчиков очереди, имеющих интерфейс @IMessageQueueEvents@.
