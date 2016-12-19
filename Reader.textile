@@ -1,6 +1,6 @@
 Объект класса @Reader@ находится в постоянном ожидании сообщений от @MessageQueue@.
 Остановится поток читателя только тогда, когда метод @MessageQueue::get@ вернёт @RetCodes::STOPPED@.
-Ф-ция handle_message вызывается для обработки каждого полученного сообщения.
+Функция handle_message вызывается для обработки каждого полученного сообщения.
 
 p. Исходный код: "Reader.h":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/Reader.h
 
