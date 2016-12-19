@@ -23,7 +23,7 @@
 * "@notify_lwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_lwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о выставлении флага запрета записи.
 * "@notify_hwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_hwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о сбросе флага запрета записи.
 * "@notify_start@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_start - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очердь готова к работе.
-* "@notify_stop@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_stop  - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очередь завершает свою работу. Вск читатели и писатели, работающий с очередью должны завершить свою работу.
+* "@notify_stop@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_stop  - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о том, что очередь завершает свою работу. Все читатели и писатели, работающий с очередью должны завершить свою работу.
 
 
 ***
