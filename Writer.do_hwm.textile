@@ -1,1 +1,9 @@
 Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer
+
+
+Метод обновляет текущее состояние объекта(@m_current_state@), присваивая ему значение @WriterState::SLEEPING@(прекращение записи).
+# @inline void do_hwm();@
+
+***
+*Сложность*
+O(1) - константная сложность.
