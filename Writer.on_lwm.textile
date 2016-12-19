@@ -1,4 +1,4 @@
-Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer, реализующий интерфейс "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents.
+Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer, реализующий интерфейс "@IMessageQueueEvents@":https://github.com/strangerars/MessageQueue/wiki/IMessageQueueEvents
 
 Вызывает метод @on_event@ с параметром @WriterEvents e = EV_LWM@
 
