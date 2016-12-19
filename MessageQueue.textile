@@ -18,7 +18,7 @@
 ***
 
 *Частные методы класса*
-* "@hwl_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.hwm_check - частный  метод, проверяющий если была достигнута верхняя отметка "high water mark". В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и оповещаются подписчикам через интерфейc @IMessageQueueEvents@.
+* "@hwm_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.hwm_check - частный  метод, проверяющий если была достигнута верхняя отметка "high water mark". В случае, если данное условие выполняется, то выставляется флаг признака запрета записи и оповещаются подписчикам через интерфейc @IMessageQueueEvents@.
 * "@lwm_check@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.lwm_check - частный  метод, проверяющий если была достигнута нижняя отметка "low water mark". В случае, если данное условие выполняется, то сбрасывается флаг признака запрета записи и оповещаются подписчикам через интерфейc @IMessageQueueEvents@.
 * "@notify_lwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_lwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о выставлении флага запрета записи.
 * "@notify_hwm@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue.notify_hwm - частный метод, синхронно оповещающий подписчиков через интерфейс @IMessageQueueEvents@ о сбросе флага запрета записи.
