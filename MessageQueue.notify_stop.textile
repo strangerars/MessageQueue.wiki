@@ -1,1 +1,10 @@
-Член класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+Метод класса "@MessageQueue@":https://github.com/strangerars/MessageQueue/wiki/MessageQueue
+
+Частный метод, синхронно оповещающий подписчиков через интерфейс IMessageQueueEvents о том, что очередь завершает свою работу. Все читатели и писатели, работающий с очередью должны завершить свою работу.
+
+***
+# @inline void notify_stop();@
+
+***
+*Сложность*
+O(n) - зависит от количества подписчиков.
