@@ -1,1 +1,9 @@
 Метод класса "@Writer@":https://github.com/strangerars/MessageQueue/wiki/Writer
+
+На основании текущего состояние объекта класса @Writer@ и события вызывает обработчик события. Для диспечеризации обработчика события используется член класса @Writer@ таблица @m_trans_table@. 
+
+# @inline void on_event(WriterEvents e);@
+
+***
+*Сложность*
+O(1) - константная сложность.
