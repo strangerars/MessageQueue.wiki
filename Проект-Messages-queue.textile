@@ -1,4 +1,3 @@
-*Проект Messages queue*
 Данный проект демонстрирует работу блокирующей потокобезопасной очереди с приоритетами и механизмом LWM/HWM.
 
 Запуск приложения с параметрами: message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]
