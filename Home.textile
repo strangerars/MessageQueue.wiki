@@ -1,6 +1,12 @@
 *Проект Messages queue*
 Данный проект демонстрирует работу блокирующей потокобезопасной очереди с приоритетами и механизмом LWM/HWM.
 
+Запуск приложения с параметрами: message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]
+* @QUEUE_SIZE@
+* @QUEUE_SIZE@
+* @QUEUE_SIZE@
+* @QUEUE_SIZE@
+* @QUEUE_SIZE@
 p. При запуске тестовое приложение работает некоторое время (порядка 10 секунд), по результату работы приложение генерирует отчет в виде файла output_<milliseconds since epoch>.csv, который может быть открыт в табличном редакторе (Excel) и подвергнут статистическому анализу.
 
 p. Для изменения параметров теста нужно изменить кодовые константы в файле "PMQueue.cpp":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/PMQueue.cpp
