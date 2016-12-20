@@ -2,10 +2,11 @@
 
 ***
 *Вид заголовка вывода:*
-@Test #,QUEUE SIZE,MESSAGE SIZE,LWL,HWL,Priority,Tokens count,Mean await time(ns),@
+@Test #,TEST_DURATION,QUEUE SIZE,MESSAGE SIZE,LWL,HWL,Priority,Tokens count,Mean await time(ns),@
 
 p. *Колонки вывода:*
 # @Test #@ - номер теста
+# @TEST_DURATION@ - продолжительность активной фазы тестового цикла
 # @QUEUE SIZE@ - размер очереди
 # @MESSAGE SIZE@ - размер текстового поля сообщения
 # @LWL@ - уровень "low water mark"
