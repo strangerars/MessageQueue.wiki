@@ -3,7 +3,7 @@
 p. Тестовое приложение предназначено для демонстрации работы класса @MessageQueue@, а также классов @Writer@ и @Reader@. Исходный код находится в файле "PMQueue.cpp":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/PMQueue.cpp.
 
 ***
-Запуск приложения с параметрами: message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [PRIORITY_COUNT] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]
+Запуск приложения с параметрами: @message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [PRIORITY_COUNT] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]@
 # @QUEUE_SIZE@ - размер очереди. Уровни HWM и LWM вычисляются как 90% и 10% соответственно (MIN:1,MAX:50000,DEFAULT:20)
 # @MESSAGE_SIZE@ - количество символов в строковом поле сообщения(MIN:1,MAX:50000,DEFAULT:50)
 # @PRIORITY_COUNT@ - количество приоритетов, используемых в тесте (MIN:1,MAX:1000,DEFAULT:15)
