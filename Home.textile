@@ -1,6 +1,6 @@
 Данный проект демонстрирует работу блокирующей потокобезопасной очереди с приоритетами и механизмом LWM/HWM.
 
-Запуск приложения с параметрами: message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [PRIORITY_COUNT] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]
+Запуск приложения с параметрами: @message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [PRIORITY_COUNT] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]@
 # @QUEUE_SIZE@ - размер очереди. Уровни HWM и LWM вычисляются как 90% и 10% от @QUEUE_SIZE@ соответственно (MIN:1,MAX:50000,DEFAULT:20)
 # @MESSAGE_SIZE@ - количество символов в строковом поле сообщения(MIN:1,MAX:50000,DEFAULT:50)
 # @PRIORITY_COUNT@ - количество приоритетов, используемых в тесте (MIN:1,MAX:1000,DEFAULT:15)
