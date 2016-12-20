@@ -2,11 +2,13 @@
 Данный проект демонстрирует работу блокирующей потокобезопасной очереди с приоритетами и механизмом LWM/HWM.
 
 Запуск приложения с параметрами: message_queue.exe [QUEUE_SIZE] [MESSAGE_SIZE] [TIME_SCALE] [REPEAT_FACTOR] [WRITERS_COUNT] [READERS_COUNT]
-* @QUEUE_SIZE@
-* @QUEUE_SIZE@
-* @QUEUE_SIZE@
-* @QUEUE_SIZE@
-* @QUEUE_SIZE@
+# @QUEUE_SIZE@ - размер очереди. Уровни HWM и LWM вычисляются как 90% и 10% соответственно (MIN:1,MAX:1000,DEFAULT:15)
+# @MESSAGE_SIZE@ - количество символов в строковом поле сообщения(MIN:1,MAX:50000,DEFAULT:50)
+# @TIME_SCALE@ - длительность теста. Цикл тестирования длится в два раза дольше. Половину времени очередь тестируется (MIN:1,MAX:100,DEFAULT:10)
+# @REPEAT_FACTOR@ - количество повторов тестового цикла (MIN:1,MAX:1000,DEFAULT:1)
+# @WRITERS_COUNT@ - количество потоков писателей (MIN:1,MAX:100,DEFAULT:6)
+# @READERS_COUNT@ - количество потоков читателей (MIN:1,MAX:100,DEFAULT:4)
+
 p. При запуске тестовое приложение работает некоторое время (порядка 10 секунд), по результату работы приложение генерирует отчет в виде файла output_<milliseconds since epoch>.csv, который может быть открыт в табличном редакторе (Excel) и подвергнут статистическому анализу.
 
 p. Для изменения параметров теста нужно изменить кодовые константы в файле "PMQueue.cpp":https://github.com/strangerars/MessageQueue/blob/master/PMQueue/PMQueue.cpp
